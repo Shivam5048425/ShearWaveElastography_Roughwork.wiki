@@ -1,6 +1,6 @@
 Welcome to the ShearWaveElastography_Roughwork wiki!
 
-1. Basic Introduction Video for SWE principle - 
+* Basic Introduction Video for SWE principle - 
 
 > 1) https://www.youtube.com/watch?v=t5P7WxxhzOQ - Animation video
 >                                              
